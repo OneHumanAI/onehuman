@@ -33,7 +33,7 @@
     "ghost-cursor": "^1.4.2",
     "typescript": "^5.9.0",
     "vercel": "^59.23.2",
-    "firebase": "^12.19.0"
+    "firebase": "^13.5.1"
   },
   "dependencies": {
     "@google-cloud/firestore": "^9.3.1",
